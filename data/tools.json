@@ -1,7 +1,7 @@
 {
   "keyword": "best ai canvas tools for ecommerce product content",
   "title": "AI canvas and product-image tools for ecommerce content",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "capabilityChecks": [
     {
       "key": "imageTools",
@@ -220,11 +220,11 @@
         "selfHostedRuntime": true
       },
       "live": {
-        "stars": 149363,
-        "lastPush": "2026-11-30T19:09:50Z",
-        "latestRelease": "v0.46.0",
-        "latestReleaseDate": "2026-11-18",
-        "checkedAt": "2026-11-30"
+        "stars": 150365,
+        "lastPush": "2026-12-07T19:47:17Z",
+        "latestRelease": "v0.47.0",
+        "latestReleaseDate": "2026-12-02",
+        "checkedAt": "2026-12-07"
       }
     }
   ]
